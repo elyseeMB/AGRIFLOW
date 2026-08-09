@@ -4,6 +4,8 @@ Application web de gestion pour la coopérative agricole COMAKI, basée à Kint�
 
 L'application s'appuie sur une analyse du cahier des charges COMAKI, incluant un module d'authentification (la Secrétaire assure le rôle d'administratrice) et la gestion des nouveaux membres directement depuis l'interface.
 
+🔗 [Design system](https://elyseemb.github.io/s8-AGRIFLOW-agricoop/components.html#colors) · 🔗 [Live](https://elyseemb.github.io/s8-AGRIFLOW-agricoop/)
+
 ## Fonctionnalités
 
 - **Authentification** — gestion des rôles (Secrétaire/Admin, Président, Trésorière, Responsable dépôt, Membre)
@@ -57,16 +59,16 @@ Ouvrir `frontend/login/login.html` dans un navigateur (ou via l'extension Live S
 ## Répartition des tâches
 
 | Qui                                                    | Dossier & pages                                                                        | Fonctions JS/Python                                                                          |
-| ------------------------------------------------------ | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Mboussa Emmanuelito (elyseeMB)                         | `frontend/login/login.html` **+** `frontend/dashboard/dashboard.html` + Design system  | `validerFormulaireLogin`, `compterJoursActifs`                                        |
-| Botoko Steven (Botoko09)                               | `frontend/membres/membres.html` **+** `frontend/comptes/comptes.html`                  | `filtrerMembresParStatut`, `rechercherMembreParNom`, `validerFormulaireNouveauMembre` |
-| Bazoungoula Bonheur Amour Parfait (bonheurbazoungoula) | `frontend/livraisons/livraisons.html`                                                  | `validerFormulaireLivraison`, `trierLivraisonsParDate`                                |
-| Holandais Mbemba Scintillé Grâciel (Holandais)         | `frontend/paiements/paiements.html`                                                    | `validerFormulairePaiement`, `calculerTotalPaiements`                                 |
-| Issoko Ulrich (thomas-issoko)                          | `frontend/ventes/ventes.html` **+** `frontend/statistiques/statistiques.html`          | `getBadgeStock`, `formaterMontant`, `trierClassementParVolume`, `formaterDate`        |
-| Lumeya Kwivangana Exaucée (lums02)                     | Design system + Backend B                                                               | Fonctions Zone A et Zone C                                                                                      |
-| Ongouya Elie Yann (elieyann-21)                        | Backend A                                                                              | Fonctions Zone B et Zone D                                                                                      |
-| Dieuveil Jaurès (VOUETA)                               | Proposition de valeur, rapport bailleur, AgriCoop_Connect_Presentation_5slides-2       | —                                                                                     |
-| Junior Rex (OMBOULA KANGA)                             | User Stories & Backlog (3 jours), FRD — Fonctionnalités, BPMN, Catalogue des exigences | —                                                                                     |
+| ------------------------------------------------------ | ---------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Mboussa Emmanuelito (elyseeMB)                         | `frontend/login/login.html` **+** `frontend/dashboard/dashboard.html` + Design system  | `validerFormulaireLogin`, `compterJoursActifs`                                                |
+| Botoko Steven (Botoko09)                               | `frontend/membres/membres.html` **+** `frontend/comptes/comptes.html`                  | `filtrerMembresParStatut`, `rechercherMembreParNom`, `validerFormulaireNouveauMembre`         |
+| Bazoungoula Bonheur Amour Parfait (bonheurbazoungoula) | `frontend/livraisons/livraisons.html`                                                  | `validerFormulaireLivraison`, `trierLivraisonsParDate`                                        |
+| Holandais Mbemba Scintillé Grâciel (Holandais)         | `frontend/paiements/paiements.html`                                                    | `validerFormulairePaiement`, `calculerTotalPaiements`                                         |
+| Issoko Ulrich (thomas-issoko)                          | `frontend/ventes/ventes.html` **+** `frontend/statistiques/statistiques.html`          | `getBadgeStock`, `formaterMontant`, `trierClassementParVolume`, `formaterDate`                |
+| Lumeya Kwivangana Exaucée (lums02)                     | Design system + Backend B                                                              | Fonctions Zone A et Zone C                                                                    |
+| Ongouya Elie Yann (elieyann-21)                        | Backend A                                                                               | Fonctions Zone B et Zone D                                                                    |
+| Dieuveil Jaurès (VOUETA)                               | Proposition de valeur, rapport bailleur, AgriCoop_Connect_Presentation_5slides-2       | —                                                                                              |
+| Junior Rex (OMBOULA KANGA)                             | User Stories & Backlog (3 jours), FRD — Fonctionnalités, BPMN, Catalogue des exigences | —                                                                                              |
 
 ![alt text](frontend/public/image.png)
 
@@ -75,7 +77,7 @@ Ouvrir `frontend/login/login.html` dans un navigateur (ou via l'extension Live S
 Chaque page est dans son propre sous-dossier avec son fichier CSS dédié. L'essentiel de votre note porte sur vos **pages HTML/CSS** (structure sémantique, box model, Flexbox/Grid, responsive mobile/tablette/desktop). Chacun complète aussi 2 à 3 fonctions JS dans `frontend/functions.js`.
 
 | Qui     | Dossier & pages                                                       | Fonctions JS                                                                          |
-| ------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| ------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
 | Dev FS1 | `frontend/login/login.html` **+** `frontend/dashboard/dashboard.html` | `validerFormulaireLogin`, `compterJoursActifs`                                        |
 | Dev FS2 | `frontend/membres/membres.html` **+** `frontend/comptes/comptes.html` | `filtrerMembresParStatut`, `rechercherMembreParNom`, `validerFormulaireNouveauMembre` |
 | Dev FS3 | `frontend/livraisons/livraisons.html`                                 | `validerFormulaireLivraison`, `trierLivraisonsParDate`                                |
@@ -85,18 +87,14 @@ Chaque page est dans son propre sous-dossier avec son fichier CSS dédié. L'ess
 
 Chaque page contient des commentaires `<!-- TODO -->` indiquant le travail attendu, avec le layout, les éléments à construire et les classes déjà utilisées par `main.js` pour injecter le contenu dynamique. **Les éléments marqués "NE PAS MODIFIER" (IDs, scripts, formulaires) sont le câblage vers le backend — ne les changez pas, sinon les données ne s'afficheront plus.**
 
-**Nouveauté — page Login (Dev FS1) :** c'est la première page que tout le monde voit. Gardez-la volontairement simple : un formulaire centré, pas de navigation complexe .
+**Nouveauté — page Login (Dev FS1) :** c'est la première page que tout le monde voit. Gardez-la volontairement simple : un formulaire centré, pas de navigation complexe.
 
 **Nouveauté — page Comptes (Dev FS2) :** réservée à la Secrétaire. `main.js` vérifie automatiquement le rôle de la personne connectée (via `/api/verifier-acces`) et affiche un message de refus si ce n'est pas elle — vous n'avez rien à coder pour cette vérification, seulement à styliser les deux états (formulaire visible / message de refus).
 
 **Nouveauté — formulaire Nouveau membre (Dev FS2, sur la page Membres) :** un formulaire à 4 champs (prénom, nom, village, contact) en bas de la page Membres existante.
 
-## Équipe Data Science — workflow
+Endpoints exposés par l'API :
 
-```bash
-cd backend
-pip install -r requirements.txt
-python -m pytest -v        # ROUGE au départ (39 tests)
 ```
 GET  /api/dashboard
 GET  /api/membres
@@ -108,6 +106,14 @@ GET  /api/rapport-bailleur
 GET  /api/utilisateurs
 GET  /api/villages
 POST /api/login
+```
+
+## Équipe Data Science — workflow
+
+```bash
+cd backend
+pip install -r requirements.txt
+python -m pytest -v        # ROUGE au départ (39 tests)
 ```
 
 ## Données
@@ -124,7 +130,7 @@ POST /api/login
 ## Règles métier
 
 | Règle | Description                                                                                       |
-| ----- | ------------------------------------------------------------------------------------------------- |
+| ----- | --------------------------------------------------------------------------------------------------- |
 | RM-1  | Une livraison à quantité ≤ 0 est refusée.                                                         |
 | RM-2  | Seuls Manioc, Maïs et Arachide sont acceptés comme cultures.                                      |
 | RM-3  | Un paiement ne peut jamais dépasser le solde restant dû à un membre.                              |
